@@ -1,0 +1,15 @@
+Stats thread started at 0.270924
+ICU TimeZone Detection - Raw Offset: -8:00, Platform Override: ''
+Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-5E407E1343F8B3D42ED8FF8878048D5F
+         Session CrashGUID >====================================================
+Loading HoloLens ini files took 0.02 seconds
+Loading IOS ini files took 0.02 seconds
+Loading Android ini files took 0.02 seconds
+Loading Mac ini files took 0.01 seconds
+Loading Linux ini files took 0.02 seconds
+Loading LinuxArm64 ini files took 0.02 seconds
+Loading TVOS ini files took 0.03 seconds
+Loading VulkanPC ini files took 0.02 seconds
+Loading Unix ini files took 0.03 seconds
+Loading Windows ini files took 0.02 seconds
