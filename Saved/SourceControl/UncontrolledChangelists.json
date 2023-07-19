@@ -5,10 +5,24 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"D:/Projects/Stems/Unreal/projecty/Content/__ExternalActors__/Dynamic/Levels/citytestlvl/4/QU/Z6WGVDF832WREO5Y3O8U9C.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/SplineGrind/Audio/Cues/Footsteps_Cue.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/SplineGrind/SplineGrindCharacters/Mannequins/Animations/Manny_AnimBP.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/ThirdPersonAssets/Blueprints/ThirdPersonCharacter_BP.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/0_percent.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/10_percent.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/35_percent.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/50_percent.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/60_percent.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/PP_ProjectYRetroShader.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/SA_Test.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/citytestlvl.umap",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/dot.uasset",
 				"E:/Main/ue/UE_5.1/Engine/Content/MapTemplates/Sky/SM_SkySphere.uasset",
 				"E:/Main/ue/UE_5.1/Engine/Content/EngineSky/BP_Sky_Sphere.uasset",
 				"D:/Projects/Stems/Unreal/rail_system/Content/Dynamic/Levels/citytestlvl.umap",
-				"D:/Projects/Stems/Unreal/rail_system/Content/jeff/NewMediaTexture.uasset"
+				"D:/Projects/Stems/Unreal/rail_system/Content/jeff/NewMediaTexture.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/__ExternalActors__/Dynamic/Levels/citytestlvl/4/QU/Z6WGVDF832WREO5Y3O8U9C.uasset"
 			]
 		}
 	]
