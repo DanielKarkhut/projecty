@@ -6,18 +6,10 @@
 			"description": "Default Uncontrolled Changelist",
 			"files": [
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariotionBliockout.umap",
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/ThirdPersonAssets/Blueprints/ThirdPersonCharacter_BP.uasset",
 				"D:/Projects/Stems/Unreal/projecty/Content/Static/Custom/PP_ProjectYRetroShader.uasset",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/_GENERATED/enmom/Box_D4C2156C.uasset",
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/citylevel1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/ThirdPersonAssets/Blueprints/ThirdPersonCharacter_BP.uasset",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariationBliockout1.umap",
 				"E:/Main/ue/UE_5.1/Engine/Content/MapTemplates/Sky/SM_SkySphere.uasset",
 				"E:/Main/ue/UE_5.1/Engine/Content/EngineSky/BP_Sky_Sphere.uasset",
 				"D:/Projects/Stems/Unreal/rail_system/Content/Dynamic/Levels/citytestlvl.umap",
@@ -26,7 +18,11 @@
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/UI/WBS_Border1.uasset",
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/UI/WBP_BaseCanvas.uasset",
 				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/UI/WBP_PauseMenu.uasset",
-				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/ThirdPersonAssets/Blueprints/ThirdPersonCharacter_BP.uasset"
+				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Blueprints/Custom/BP_BreakWall.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/LevelPrototyping/Materials/M_Solid.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/LevelPrototyping/Materials/MI_Solid_Blue.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Static/SplineGrind/SplineGrindCharacters/Mannequins/Animations/Manny_AnimBP.uasset",
+				"D:/Projects/Stems/Unreal/projecty/Content/Dynamic/Levels/VariotionBliockout.umap"
 			]
 		}
 	]
